@@ -23,26 +23,14 @@ Des projets pour travailler et apprendre avec l’IA, en gardant la main sur les
 
 Choisissez le besoin qui vous intéresse :
 
-- [Suivre le travail confié à l’IA](https://github.com/libre-ai/ai-work-supervision)
-- [Comprendre quels usages des modèles sont permis](https://github.com/libre-ai/ai-model-policy)
-- [Préparer et animer un atelier d’apprentissage](https://github.com/libre-ai/learning-session-facilitation)
-- [Retrouver ses notes et leurs sources](https://github.com/libre-ai/personal-knowledge-workspace)
 - [Signaler un incident et vérifier sa correction](https://github.com/libre-ai/issue-reporting)
+- [Vérifier ce qu’une présentation, une page ou un document sur l’IA établit réellement](https://github.com/libre-ai/pipeau)
 
 ## Pour les développeurs
 
-Ces composants sont prévus pour construire et relier les produits :
+Ce composant définit ce que les outils échangent :
 
-- [Construire les interfaces des applications](https://github.com/libre-ai/application-development-toolkit)
 - [Définir les données échangées entre outils](https://github.com/libre-ai/schemas-and-contracts)
-- [Synchroniser des données partagées](https://github.com/libre-ai/collaborative-data-sync)
-- [Évaluer si une exécution peut continuer ou reprendre](https://github.com/libre-ai/execution-continuity-evaluator)
-- [Limiter les accès des programmes exécutés](https://github.com/libre-ai/execution-sandbox)
-- [Vérifier les permissions d’une action](https://github.com/libre-ai/capability-authorization)
-- [Appliquer les règles de conservation et de suppression](https://github.com/libre-ai/organization-data-lifecycle)
-- [Examiner les règles d’accès aux bases de données](https://github.com/libre-ai/database-policy-inspector)
-- [Vérifier qu’un fichier correspond à ce qui est attendu](https://github.com/libre-ai/artifact-verification)
-- [Consigner les contrôles qu’un agent a réellement exécutés](https://github.com/libre-ai/pi-evidence)
 
 ## État des projets
 
@@ -54,36 +42,11 @@ Ces composants sont prévus pour construire et relier les produits :
 
 | Projet | Résumé | Avancement | Maturité | Vérifié le |
 | --- | --- | --- | --- | --- |
-| [ai-model-policy](https://github.com/libre-ai/ai-model-policy) | ai-model-policy: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
 | [signalement](https://github.com/libre-ai/issue-reporting) | Signalement web relu, reproduction exécutable et vérification déterministe, avec projections portables vers plusieurs systèmes de travail. | 18,8 % du périmètre actuellement déclaré | specified | 2026-10-07 |
-| [learning-session-facilitation](https://github.com/libre-ai/learning-session-facilitation) | learning-session-facilitation: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [personal-knowledge-workspace](https://github.com/libre-ai/personal-knowledge-workspace) | personal-knowledge-workspace: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [square-control](https://github.com/libre-ai/square-control) | Local macOS window layout tool, Rust core and Swift shell, no network. | 26,3 % du périmètre actuellement déclaré | specified | 2026-10-14 |
-### Orchestration (couche 2)
-
-| Projet | Résumé | Avancement | Maturité | Vérifié le |
-| --- | --- | --- | --- | --- |
-| [ai-work-supervision](https://github.com/libre-ai/ai-work-supervision) | ai-work-supervision: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [execution-continuity-evaluator](https://github.com/libre-ai/execution-continuity-evaluator) | Cœur Rust sans effet pour le contrôle et les décisions authorized-execution, avec preuves de rejeu déterministe et outillage de revue. | 100 % du périmètre actuellement déclaré | usable | 2026-09-10 |
-| [execution-sandbox](https://github.com/libre-ai/execution-sandbox) | Bibliothèque candidate de confinement attesté : cœur Rust et module hôte présents, dépendances explicitement bornées, qualification Linux et admission du garde encore ouvertes. | 0 % du périmètre actuellement déclaré | specified | 2026-09-12 |
-### Briques structurantes (couche 3)
-
-| Projet | Résumé | Avancement | Maturité | Vérifié le |
-| --- | --- | --- | --- | --- |
-| [artifact-verification](https://github.com/libre-ai/artifact-verification) | artifact-verification: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [capability-authorization](https://github.com/libre-ai/capability-authorization) | Autorisation interne Biscuit Ed25519, refus par défaut : émission, atténuation, vérification, révocation et rotation à deux clés. | 50 % du périmètre actuellement déclaré | usable | 2026-07-30 |
-### Atelier (couche 4)
-
-| Projet | Résumé | Avancement | Maturité | Vérifié le |
-| --- | --- | --- | --- | --- |
-| [collaborative-data-sync](https://github.com/libre-ai/collaborative-data-sync) | collaborative-data-sync: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-08 |
-| [organization-data-lifecycle](https://github.com/libre-ai/organization-data-lifecycle) | organization-data-lifecycle: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
 ### Transverse
 
 | Projet | Résumé | Avancement | Maturité | Vérifié le |
 | --- | --- | --- | --- | --- |
-| [database-policy-inspector](https://github.com/libre-ai/database-policy-inspector) | database-policy-inspector: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [pi-evidence](https://github.com/libre-ai/pi-evidence) | Pi package and CLI for declared-check evidence and replay. | 50 % du périmètre actuellement déclaré | usable | 2026-10-06 |
 | [pipeau](https://github.com/libre-ai/pipeau) | Standalone plugin and CLI (Pipeau) that audits claims in presentations, pages, documents and video transcripts. | Avancement non calculable — périmètre à clarifier | usable | 2026-12-09 |
 | [project-governance](https://github.com/libre-ai/project-governance) | Autorité de doctrine : décisions, invariants, index d'écosystème, schéma de fiches, outillage de flotte. | 33,3 % du périmètre actuellement déclaré | usable | 2026-10-08 |
 | [schemas-and-contracts](https://github.com/libre-ai/schemas-and-contracts) | Autorité canonique des contrats : catalogue, vecteurs, politiques de compatibilité. | 50 % du périmètre actuellement déclaré | usable | 2026-07-30 |

@@ -16,20 +16,7 @@ The short-name generation that preceded this portfolio (feed-radar, notebook, po
 
 Repositories:
 - https://github.com/libre-ai/.github
-- https://github.com/libre-ai/ai-model-policy
-- https://github.com/libre-ai/ai-work-supervision
-- https://github.com/libre-ai/application-development-toolkit
-- https://github.com/libre-ai/artifact-verification
-- https://github.com/libre-ai/capability-authorization
-- https://github.com/libre-ai/collaborative-data-sync
-- https://github.com/libre-ai/database-policy-inspector
-- https://github.com/libre-ai/execution-continuity-evaluator
-- https://github.com/libre-ai/execution-sandbox
 - https://github.com/libre-ai/issue-reporting
-- https://github.com/libre-ai/learning-session-facilitation
-- https://github.com/libre-ai/organization-data-lifecycle
-- https://github.com/libre-ai/personal-knowledge-workspace
-- https://github.com/libre-ai/pi-evidence
+- https://github.com/libre-ai/pipeau
 - https://github.com/libre-ai/project-governance
-- https://github.com/libre-ai/project-website
 - https://github.com/libre-ai/schemas-and-contracts
