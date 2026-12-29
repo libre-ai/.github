@@ -43,6 +43,11 @@ Ce composant définit ce que les outils échangent :
 | Projet | Résumé | Avancement | Maturité | Vérifié le |
 | --- | --- | --- | --- | --- |
 | [signalement](https://github.com/libre-ai/issue-reporting) | Signalement web relu, reproduction exécutable et vérification déterministe, avec projections portables vers plusieurs systèmes de travail. | 18,8 % du périmètre actuellement déclaré | specified | 2026-10-07 |
+### Briques structurantes (couche 3)
+
+| Projet | Résumé | Avancement | Maturité | Vérifié le |
+| --- | --- | --- | --- | --- |
+| [capability-authorization](https://github.com/libre-ai/capability-authorization) | Autorisation interne Biscuit Ed25519, refus par défaut : émission, atténuation, vérification, révocation et rotation à deux clés. | 50 % du périmètre actuellement déclaré | usable | 2026-07-30 |
 ### Transverse
 
 | Projet | Résumé | Avancement | Maturité | Vérifié le |
