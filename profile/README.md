@@ -27,8 +27,7 @@ Choose the need that interests you:
 - [Understand which model uses are permitted](https://github.com/libre-ai/ai-model-policy)
 - [Prepare and facilitate a learning session](https://github.com/libre-ai/learning-session-facilitation)
 - [Find your notes and their sources](https://github.com/libre-ai/personal-knowledge-workspace)
-- [Plan an itinerary using sources you can inspect](https://github.com/libre-ai/travel-itinerary-planner)
-- [Report an incident and verify its fix](https://github.com/libre-ai/signalement)
+- [Report an incident and verify its fix](https://github.com/libre-ai/issue-reporting)
 
 ## For developers
 
@@ -56,13 +55,10 @@ These components are planned to build and connect the products:
 | Projet | Résumé | Avancement | Maturité | Vérifié le |
 | --- | --- | --- | --- | --- |
 | [ai-model-policy](https://github.com/libre-ai/ai-model-policy) | ai-model-policy: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [ai-practice-workbench](https://github.com/libre-ai/ai-practice-workbench) | archived; its scope moved to libre-ai/personal-knowledge-workspace | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [carriere](https://github.com/libre-ai/carriere) | Assistant de recherche d'emploi pour cadres — souverain, explicable (8e produit, ratifié 2026-07-23). | Avancement non calculable — périmètre à clarifier | idea | 2026-10-08 |
-| [information-feed-filter](https://github.com/libre-ai/information-feed-filter) | archived; its scope moved to libre-ai/personal-knowledge-workspace | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
+| [signalement](https://github.com/libre-ai/issue-reporting) | Signalement web relu, reproduction exécutable et vérification déterministe, avec projections portables vers plusieurs systèmes de travail. | 18,8 % du périmètre actuellement déclaré | specified | 2026-10-07 |
 | [learning-session-facilitation](https://github.com/libre-ai/learning-session-facilitation) | learning-session-facilitation: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
 | [personal-knowledge-workspace](https://github.com/libre-ai/personal-knowledge-workspace) | personal-knowledge-workspace: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
-| [signalement](https://github.com/libre-ai/signalement) | Signalement web relu, reproduction exécutable et vérification déterministe, avec projections portables vers plusieurs systèmes de travail. | 18,8 % du périmètre actuellement déclaré | specified | 2026-10-07 |
-| [travel-itinerary-planner](https://github.com/libre-ai/travel-itinerary-planner) | travel-itinerary-planner: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-08 |
+| [square-control](https://github.com/libre-ai/square-control) | Local macOS window layout tool, Rust core and Swift shell, no network. | 26,3 % du périmètre actuellement déclaré | specified | 2026-10-14 |
 ### Orchestration (couche 2)
 
 | Projet | Résumé | Avancement | Maturité | Vérifié le |
@@ -88,6 +84,7 @@ These components are planned to build and connect the products:
 | --- | --- | --- | --- | --- |
 | [database-policy-inspector](https://github.com/libre-ai/database-policy-inspector) | database-policy-inspector: recovered sources with documentary integration under review. | Avancement non calculable — périmètre à clarifier | idea | 2026-10-07 |
 | [pi-evidence](https://github.com/libre-ai/pi-evidence) | Pi package and CLI for declared-check evidence and replay. | 50 % du périmètre actuellement déclaré | usable | 2026-10-06 |
+| [pipeau](https://github.com/libre-ai/pipeau) | Standalone plugin and CLI (Pipeau) that audits claims in presentations, pages, documents and video transcripts. | Avancement non calculable — périmètre à clarifier | usable | 2026-12-09 |
 | [project-governance](https://github.com/libre-ai/project-governance) | Autorité de doctrine : décisions, invariants, index d'écosystème, schéma de fiches, outillage de flotte. | 33,3 % du périmètre actuellement déclaré | usable | 2026-10-08 |
 | [schemas-and-contracts](https://github.com/libre-ai/schemas-and-contracts) | Autorité canonique des contrats : catalogue, vecteurs, politiques de compatibilité. | 50 % du périmètre actuellement déclaré | usable | 2026-07-30 |
 ### Moyeu

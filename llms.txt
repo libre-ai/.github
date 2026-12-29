@@ -25,6 +25,7 @@ Repositories:
 - https://github.com/libre-ai/database-policy-inspector
 - https://github.com/libre-ai/execution-continuity-evaluator
 - https://github.com/libre-ai/execution-sandbox
+- https://github.com/libre-ai/issue-reporting
 - https://github.com/libre-ai/learning-session-facilitation
 - https://github.com/libre-ai/organization-data-lifecycle
 - https://github.com/libre-ai/personal-knowledge-workspace
@@ -32,5 +33,3 @@ Repositories:
 - https://github.com/libre-ai/project-governance
 - https://github.com/libre-ai/project-website
 - https://github.com/libre-ai/schemas-and-contracts
-- https://github.com/libre-ai/signalement
-- https://github.com/libre-ai/travel-itinerary-planner
