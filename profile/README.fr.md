@@ -3,16 +3,25 @@
 
 # Libre AI
 
-Des outils open source pour travailler avec l’IA, publiés dans cette organisation GitHub. Aucun des deux produits n’a de version publiée.
+Du code open source publié dans cette organisation GitHub : un produit et une petite expérimentation.
 
-## Produits
+## Produit
 
-- [issue-reporting](https://github.com/libre-ai/issue-reporting) : signalement d’incidents web. Aujourd’hui, c’est une extension de navigateur locale et expérimentale, en cours de validation : capture volontaire, masquage par pixels, brouillons chiffrés par phrase secrète, export ZIP relu. Elle ne livre ni API serveur, ni synchronisation avec des outils de suivi, ni worker de reproduction. La qualification sur Chrome, Firefox et Safari n’est pas terminée. Licence du code : EUPL-1.2.
-- [pipeau](https://github.com/libre-ai/pipeau) : passe au crible les affirmations sur l’IA dans des présentations, des pages, des documents et des transcriptions de vidéos. Un skill, une ligne de commande et des plugins pour harnais ; Bun est requis, et rien n’est publié sur npm ni en binaire. L’agent lit et juge ; `pipeau verify`, quand on la lance, contrôle que chaque chaîne citée figure dans la source, pas que le verdict est juste. Licence du code : Apache-2.0.
+[issue-reporting](https://github.com/libre-ai/issue-reporting) est une extension de navigateur pour décrire un problème constaté sur une page web. Elle fait trois choses, sur le poste de la personne :
+
+- elle capture la zone visible d’un onglet, ou une vidéo d’une source choisie, seulement sur demande ;
+- elle masque : la personne recadre, noircit ou retire ce qui ne doit pas être remis, puis relit le résultat exact ;
+- elle exporte une archive chiffrée, que la personne remet elle-même.
+
+Elle n’envoie rien : il n’y a ni serveur, ni compte, ni ticket. Elle est expérimentale, et aucune version n’est publiée ni soumise à un magasin. Elle s’installe à la main dans Chrome et Firefox ; Safari n’est pas qualifié : il n’a jamais été essayé sur un appareil Apple. Licence du code : EUPL-1.2. Son README est en français.
+
+## Expérimentation
+
+[pipeau](https://github.com/libre-ai/pipeau) est une petite expérimentation faite pour le plaisir. Ce n’est pas un produit. Elle passe au crible les affirmations d’une présentation, d’une page web, d’un document ou de la transcription d’une vidéo. Un agent d’IA lit et juge ; la commande `pipeau verify`, quand on la lance, contrôle que chaque citation est présente dans la source, pas que l’affirmation en découle. Bun est requis, et rien n’est publié sur npm ni en binaire. Licence du code : Apache-2.0. Son README est en français.
 
 ## Règles
 
-[project-governance](https://github.com/libre-ai/project-governance) contient les [règles communes](https://github.com/libre-ai/project-governance/blob/HEAD/RULES.md) et deux contrôles d’intégration continue réutilisables : licences avec signature des commits, et identifiants privés ou chemins propres à une machine.
+[project-governance](https://github.com/libre-ai/project-governance) contient les [règles communes](https://github.com/libre-ai/project-governance/blob/main/RULES.md) (en français) et deux contrôles d’intégration continue réutilisables. Le premier contrôle la signature des commits, la conformité REUSE et la licence déclarée par les paquets. Le second refuse les chemins propres à une machine et les liens symboliques qui ne restent pas dans le dépôt.
 
 ## Contribuer
 
