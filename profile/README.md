@@ -3,16 +3,25 @@
 
 # Libre AI
 
-Open-source tools for working with AI, published in this GitHub organization. Neither product has a release.
+Open-source code published in this GitHub organization: one product and one small experiment.
 
-## Products
+## Product
 
-- [issue-reporting](https://github.com/libre-ai/issue-reporting): web incident reporting. Today it is an experimental local browser extension, still being validated: voluntary capture, pixel masking, passphrase-encrypted drafts, reviewed ZIP export. It ships no server API, no synchronization with trackers and no reproduction worker. Qualification on Chrome, Firefox and Safari is not complete. License of the code: EUPL-1.2. Its README is in French.
-- [pipeau](https://github.com/libre-ai/pipeau): checks claims made about AI in presentations, pages, documents and video transcripts. A skill, a command line and harness plugins; it needs Bun and is published neither on npm nor as a binary. The agent reads and judges; `pipeau verify`, when run, checks that each quoted string is in the source, not that the verdict is right. License of the code: Apache-2.0. Its README is in French.
+[issue-reporting](https://github.com/libre-ai/issue-reporting) is a browser extension for describing a problem seen on a web page. It does three things, on the person’s own machine:
+
+- it captures the visible part of a tab, or a video of a chosen source, only on request;
+- it masks: the person crops, blacks out or removes what must not be handed over, then reviews the exact result;
+- it exports an encrypted archive, which the person hands over themselves.
+
+It sends nothing: there is no server, no account and no ticket. It is experimental, and no version is published or submitted to a store. It is installed by hand in Chrome and Firefox; Safari is not qualified: it has never been tried on an Apple device. License of the code: EUPL-1.2. Its README is in French.
+
+## Experiment
+
+[pipeau](https://github.com/libre-ai/pipeau) is a small experiment made for fun. It is not a product. It goes through the claims made in a presentation, a web page, a document or a video transcript. An AI agent reads and judges; the `pipeau verify` command, when someone runs it, checks that each quotation is present in the source, not that the claim follows from it. It needs Bun and is published neither on npm nor as a binary. License of the code: Apache-2.0. Its README is in French.
 
 ## Rules
 
-[project-governance](https://github.com/libre-ai/project-governance) holds the shared [rules](https://github.com/libre-ai/project-governance/blob/HEAD/RULES.md) (in French) and two reusable CI checks: licensing with commit sign-off, and private identifiers or machine-local paths.
+[project-governance](https://github.com/libre-ai/project-governance) holds the shared [rules](https://github.com/libre-ai/project-governance/blob/main/RULES.md) (in French) and two reusable CI checks. The first checks commit sign-off, REUSE compliance and the license declared by packages. The second refuses machine-local paths and symbolic links that do not stay inside the repository.
 
 ## Contribute
 
