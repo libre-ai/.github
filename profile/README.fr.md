@@ -13,7 +13,7 @@ Du code open source publié dans cette organisation GitHub : un produit et une p
 - elle masque : la personne recadre, noircit ou retire ce qui ne doit pas être remis, puis relit le résultat exact ;
 - elle exporte une archive chiffrée, que la personne remet elle-même.
 
-Elle n’envoie rien : il n’y a ni serveur, ni compte, ni ticket. Elle est expérimentale, et aucune version n’est publiée ni soumise à un magasin. Elle s’installe à la main dans Chrome et Firefox ; Safari n’est pas qualifié : il n’a jamais été essayé sur un appareil Apple. Licence du code : EUPL-1.2. Son README est en français.
+Elle n’envoie rien : il n’y a ni serveur, ni compte, ni ticket. Elle est expérimentale. La [version 0.1.0](https://github.com/libre-ai/issue-reporting/releases/tag/v0.1.0) est publiée, et aucune n’est soumise à un magasin : elle s’installe à la main dans Chrome et Firefox ; Safari n’est pas qualifié : il n’a jamais été essayé sur un appareil Apple. Licence du code : EUPL-1.2. Son README est en français.
 
 ## Expérimentation
 
@@ -21,7 +21,7 @@ Elle n’envoie rien : il n’y a ni serveur, ni compte, ni ticket. Elle est exp
 
 ## Règles
 
-[project-governance](https://github.com/libre-ai/project-governance) contient les [règles communes](https://github.com/libre-ai/project-governance/blob/main/RULES.md) (en français) et deux contrôles d’intégration continue réutilisables. Le premier contrôle la signature des commits, la conformité REUSE et la licence déclarée par les paquets. Le second refuse les chemins propres à une machine et les liens symboliques qui ne restent pas dans le dépôt.
+[project-governance](https://github.com/libre-ai/project-governance) contient les [règles communes](https://github.com/libre-ai/project-governance/blob/main/RULES.md) (en français), la [stack](https://github.com/libre-ai/project-governance/blob/main/STACK.md), la [stratégie](https://github.com/libre-ai/project-governance/blob/main/STRATEGIE.md) et deux contrôles d’intégration continue réutilisables. Le premier contrôle la signature des commits, la conformité REUSE et la licence déclarée par les paquets. Le second refuse les chemins propres à une machine et les liens symboliques qui ne restent pas dans le dépôt.
 
 ## Contribuer
 

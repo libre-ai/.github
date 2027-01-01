@@ -13,7 +13,7 @@ Open-source code published in this GitHub organization: one product and one smal
 - it masks: the person crops, blacks out or removes what must not be handed over, then reviews the exact result;
 - it exports an encrypted archive, which the person hands over themselves.
 
-It sends nothing: there is no server, no account and no ticket. It is experimental, and no version is published or submitted to a store. It is installed by hand in Chrome and Firefox; Safari is not qualified: it has never been tried on an Apple device. License of the code: EUPL-1.2. Its README is in French.
+It sends nothing: there is no server, no account and no ticket. It is experimental. [Version 0.1.0](https://github.com/libre-ai/issue-reporting/releases/tag/v0.1.0) is published and none is submitted to a store: it is installed by hand in Chrome and Firefox; Safari is not qualified: it has never been tried on an Apple device. License of the code: EUPL-1.2. Its README is in French.
 
 ## Experiment
 
@@ -21,7 +21,7 @@ It sends nothing: there is no server, no account and no ticket. It is experiment
 
 ## Rules
 
-[project-governance](https://github.com/libre-ai/project-governance) holds the shared [rules](https://github.com/libre-ai/project-governance/blob/main/RULES.md) (in French) and two reusable CI checks. The first checks commit sign-off, REUSE compliance and the license declared by packages. The second refuses machine-local paths and symbolic links that do not stay inside the repository.
+[project-governance](https://github.com/libre-ai/project-governance) holds the shared [rules](https://github.com/libre-ai/project-governance/blob/main/RULES.md) and, also in French, the [stack](https://github.com/libre-ai/project-governance/blob/main/STACK.md) and the [strategy](https://github.com/libre-ai/project-governance/blob/main/STRATEGIE.md), with two reusable CI checks. The first checks commit sign-off, REUSE compliance and the license declared by packages. The second refuses machine-local paths and symbolic links that do not stay inside the repository.
 
 ## Contribute
 
