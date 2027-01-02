@@ -3,7 +3,7 @@
 
 # Libre AI
 
-Du code open source publié dans cette organisation GitHub : un produit et une petite expérimentation.
+Du code open source publié dans cette organisation GitHub : un produit, le kit qui sert à construire, et une petite expérimentation.
 
 ## Produit
 
@@ -14,6 +14,10 @@ Du code open source publié dans cette organisation GitHub : un produit et une p
 - elle exporte une archive chiffrée, que la personne remet elle-même.
 
 Elle n’envoie rien : il n’y a ni serveur, ni compte, ni ticket. Elle est expérimentale. La [version 0.1.0](https://github.com/libre-ai/issue-reporting/releases/tag/v0.1.0) est publiée, et aucune n’est soumise à un magasin : elle s’installe à la main dans Chrome et Firefox ; Safari n’est pas qualifié : il n’a jamais été essayé sur un appareil Apple. Licence du code : EUPL-1.2. Son README est en français.
+
+## Kit
+
+[factory](https://github.com/libre-ai/factory) se pose sur les agents de code que vous avez déjà, comme Claude Code, Codex ou Pi. Elle leur donne des règles communes et des savoir-faire, et crée des projets neufs avec leurs contrôles. Elle montre ce qu’elle va écrire avant de l’écrire, n’écrase rien, et se retire en laissant vos fichiers comme avant. Essayée sous Linux seulement ; règles en français. Licence : Apache-2.0.
 
 ## Expérimentation
 

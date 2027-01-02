@@ -3,7 +3,7 @@
 
 # Libre AI
 
-Open-source code published in this GitHub organization: one product and one small experiment.
+Open-source code published in this GitHub organization: one product, the kit we build with, and one small experiment.
 
 ## Product
 
@@ -14,6 +14,10 @@ Open-source code published in this GitHub organization: one product and one smal
 - it exports an encrypted archive, which the person hands over themselves.
 
 It sends nothing: there is no server, no account and no ticket. It is experimental. [Version 0.1.0](https://github.com/libre-ai/issue-reporting/releases/tag/v0.1.0) is published and none is submitted to a store: it is installed by hand in Chrome and Firefox; Safari is not qualified: it has never been tried on an Apple device. License of the code: EUPL-1.2. Its README is in French.
+
+## Kit
+
+[factory](https://github.com/libre-ai/factory) sits on the coding agents you already have, such as Claude Code, Codex or Pi. It gives them shared rules and skills, and creates new projects with their checks. It shows what it will write before writing it, overwrites nothing, and its removal leaves your files as they were. Tried on Linux only; the rules are in French. License: Apache-2.0.
 
 ## Experiment
 
